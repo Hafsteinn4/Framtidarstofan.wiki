@@ -1,2 +1,2 @@
-Verksmiðja 1
-Framtíðarstofan
+# Verksmiðja 1
+# Framtíðarstofan
